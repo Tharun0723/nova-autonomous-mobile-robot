@@ -1,0 +1,32 @@
+# ROS 2 build files
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ROS and Gazebo
+*.bag
+*.db3
+*.mcap
+*.log
+*.ros2/
+.gazebo/
+.gz/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*~
